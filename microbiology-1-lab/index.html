@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>أحياء دقيقة 1 عملي — الجلسات التفاعلية</title>
+  <script src="https://telegram.org/js/telegram-web-app.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #05050A;
+      --card: #0D0E1A;
+      --stroke: rgba(255,255,255,0.09);
+      --gold: #F4B860;
+      --gold-bright: #FDE68A;
+      --lav: #A99BFF;
+      --lav-bright: #DDD6FE;
+      --text: #F4F2FA;
+      --muted: #9A96B0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(720px 420px at 85% -10%, rgba(244,184,96,0.12), transparent 60%),
+        radial-gradient(720px 420px at 15% -10%, rgba(169,155,255,0.13), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      font-family: 'IBM Plex Sans Arabic', 'Cairo', sans-serif;
+      padding: 20px 14px 36px;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    .hero {
+      background: linear-gradient(150deg, rgba(244,184,96,0.09), rgba(169,155,255,0.09)), var(--card);
+      border: 1px solid rgba(244,184,96,0.32);
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin-bottom: 18px;
+      text-align: center;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 12px;
+      border-radius: 999px;
+      font-family: 'Cairo', sans-serif;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--gold-bright);
+      background: rgba(244,184,96,0.14);
+      border: 1px solid rgba(244,184,96,0.35);
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-family: 'Cairo', sans-serif;
+      font-size: 22px;
+      font-weight: 900;
+      background: linear-gradient(110deg, var(--gold-bright), var(--gold), var(--lav-bright));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .sub { margin: 0; font-size: 13.5px; color: var(--muted); }
+    .grid { display: grid; gap: 10px; }
+    .item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      border-right: 3.5px solid var(--lav);
+      border-radius: 14px;
+      padding: 13px 15px;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .item:nth-child(even) { border-right-color: var(--gold); }
+    .item:hover {
+      transform: translateY(-2px);
+      border-color: rgba(244,184,96,0.45);
+      box-shadow: 0 12px 26px -14px rgba(169,155,255,0.38);
+    }
+    .num {
+      width: 34px; height: 34px;
+      border-radius: 10px;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-family: 'Cairo', sans-serif; font-weight: 900; font-size: 14px;
+      background: rgba(169,155,255,0.15);
+      color: var(--lav-bright);
+      border: 1px solid rgba(169,155,255,0.35);
+      flex: none;
+    }
+    .item:nth-child(even) .num {
+      background: rgba(244,184,96,0.14);
+      color: var(--gold-bright);
+      border-color: rgba(244,184,96,0.35);
+    }
+    .meta { flex: 1; min-width: 0; }
+    .title { font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 15px; margin-bottom: 2px; }
+    .desc { font-size: 12px; color: var(--muted); }
+    .go { color: var(--gold-bright); font-weight: 800; font-size: 13px; flex: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="pill">جامعة حماة — كلية الصيدلة • السنة الثالثة</div>
+      <h1>أحياء دقيقة 1 عملي</h1>
+      <p class="sub">اختر الجلسة العملية لفتح المحاضرة التفاعلية والاختبارات والفلاش كاردز</p>
+    </header>
+    <main class="grid">
+      <a class="item" href="session-1.html"><span class="num">1</span><div class="meta"><div class="title">الجلسة 1: تعاريف عامة وتصنيف الطفيليات</div><div class="desc">General Definitions &amp; Parasite Classification</div></div><span class="go">فتح ←</span></a>
+      <a class="item" href="session-2.html"><span class="num">2</span><div class="meta"><div class="title">الجلسة 2: إجراءات الأمان في المخبر وفحص البراز</div><div class="desc">Lab Safety &amp; Stool Examination</div></div><span class="go">فتح ←</span></a>
+      <a class="item" href="session-3.html"><span class="num">3</span><div class="meta"><div class="title">الجلسة 3: الموجودات الطبيعية وتحليل البراز</div><div class="desc">Normal Findings &amp; Stool Analysis</div></div><span class="go">فتح ←</span></a>
+      <a class="item" href="session-4.html"><span class="num">4</span><div class="meta"><div class="title">الجلسة 4: الأوالي الطفيلية في عينات البراز</div><div class="desc">Parasitic Protozoa in Stool</div></div><span class="go">فتح ←</span></a>
+      <a class="item" href="session-5.html"><span class="num">5</span><div class="meta"><div class="title">الجلسة 5: بيوض بعض الديدان في عينات البراز</div><div class="desc">Helminth Eggs in Stool</div></div><span class="go">فتح ←</span></a>
+      <a class="item" href="session-6.html"><span class="num">6</span><div class="meta"><div class="title">الجلسة 6: الطفيليات الدموية</div><div class="desc">Blood Parasites</div></div><span class="go">فتح ←</span></a>
+      <a class="item" href="session-7.html"><span class="num">7</span><div class="meta"><div class="title">الجلسة 7: مفصليات الأرجل الطفيلية</div><div class="desc">Parasitic Arthropods</div></div><span class="go">فتح ←</span></a>
+      <a class="item" href="session-8.html"><span class="num">8</span><div class="meta"><div class="title">الجلسة 8: صف العناكب</div><div class="desc">Class Arachnida</div></div><span class="go">فتح ←</span></a>
+      <a class="item" href="session-9.html"><span class="num">9</span><div class="meta"><div class="title">الجلسة 9: الفطريات الطبية</div><div class="desc">Medical Mycology</div></div><span class="go">فتح ←</span></a>
+    </main>
+  </div>
+  <script>
+    if (window.Telegram && window.Telegram.WebApp) {
+      window.Telegram.WebApp.ready();
+      window.Telegram.WebApp.expand();
+    }
+  </script>
+</body>
+</html>
